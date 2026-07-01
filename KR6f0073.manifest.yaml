@@ -1,0 +1,45 @@
+canonical_identifier: bkk:krp/KR6f0073/v1
+canonical_location: https://kanripo.org/bkk/KR6f0073/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 觀無量壽佛經疏
+  identifiers:
+    alt_id:
+    - T37n1750
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T37/T37n1750.xml
+    old_id: T37n1750
+  edition:
+    short: bkk
+editions:
+- short: 甲
+  label: 甲
+  source_xml_id: wit1
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6f0073_000.yaml, hash: 'sha256:2156b469b74478eb8e99cdf0ea28bc3a605cd22fdb0c2469eb25cd35ec191c82'}
+  - {seq: 1, filename: KR6f0073_001.yaml, hash: 'sha256:b3975927e7c28ba9217ccee9986f8aba3060c6e68e3b59d911492e029ffa61fe'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6f0073_001.markers.yaml, hash: 'sha256:449de56935866f779ab31c72e442521dadac71ff6bccbd77894bde2be3549762'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6f0073_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 12067
+  label: 佛說觀無量壽佛經疏并序
+  type: juan
+  level: 1
+hash: sha256:5fc44c114adca23509b723cb7129cd8a5d454cc5df8a51d87b474e03bac147f0
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
