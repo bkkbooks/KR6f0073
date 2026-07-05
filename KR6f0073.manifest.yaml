@@ -25,9 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6f0073_000.yaml, hash: 'sha256:2156b469b74478eb8e99cdf0ea28bc3a605cd22fdb0c2469eb25cd35ec191c82'}
-  - {seq: 1, filename: KR6f0073_001.yaml, hash: 'sha256:b3975927e7c28ba9217ccee9986f8aba3060c6e68e3b59d911492e029ffa61fe'}
+  - {seq: 1, filename: KR6f0073_001.yaml, hash: 'sha256:06869dd5721d4d738b397c45b62521bd3ab0446a5f19d3f9a3acb57bb98467ef'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6f0073_001.markers.yaml, hash: 'sha256:449de56935866f779ab31c72e442521dadac71ff6bccbd77894bde2be3549762'}
+  - {seq: 0, role: markers, filename: assets/KR6f0073_000.markers.yaml, hash: 'sha256:693bae8d596c3b663e707b897aafa401d00e862dc36b913c529214fc913d0173'}
+  - {seq: 1, role: markers, filename: assets/KR6f0073_001.markers.yaml, hash: 'sha256:7e46b7c683034acaaf2d7a8c06e5e74eff48d657969b0c26cc66f241c7892417'}
 table_of_contents:
 - ref:
     seq: 1
@@ -39,7 +40,4 @@ table_of_contents:
   label: 佛說觀無量壽佛經疏并序
   type: juan
   level: 1
-hash: sha256:5fc44c114adca23509b723cb7129cd8a5d454cc5df8a51d87b474e03bac147f0
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:8d2d39c99484ac8d0cb9bae6cb71a73a6cbefcdd74f111d421dec19eec616ce6
